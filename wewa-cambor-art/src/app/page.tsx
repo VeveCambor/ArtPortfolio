@@ -526,7 +526,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-10 pb-20 pt-16 sm:pt-20 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-12 lg:pb-32 lg:pt-28">
           <div className="fade-in-up relative z-10 max-w-xl text-center sm:text-left">
             <h1 className="text-4xl font-semibold tracking-[-0.06em] text-white sm:text-6xl lg:text-6xl xl:text-7xl">
-              Wewa Čambor, portfolio ilustrací a volné tvorby.
+              Wewa Čambor, portfolio ilustrací a{"\u00a0"}volné tvorby.
             </h1>
             <p className="mx-auto mt-6 max-w-lg text-base leading-7 text-stone-300 sm:mx-0 sm:mt-7 sm:text-lg sm:leading-8">
               WewaCamborArt představuje autorskou ilustraci, fantasy knižní
