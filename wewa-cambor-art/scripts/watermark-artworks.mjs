@@ -4,6 +4,7 @@ import sharp from "sharp";
 
 const sourceDir = path.join(process.cwd(), "public", "artworks");
 const outputDir = path.join(process.cwd(), "public", "artworks-watermarked");
+const galleryDirectories = new Set(["ilustrace", "volnatvorba", "grafika"]);
 const watermarkText = "Wewa Čambor";
 const signatureText = "© Wewa Čambor";
 const supportedExtensions = new Set([
@@ -93,7 +94,13 @@ async function main() {
   await fs.access(sourceDir);
   await fs.rm(outputDir, { recursive: true, force: true });
 
-  const imageFiles = await listImageFiles(sourceDir);
+  const imageFiles = (
+    await Promise.all(
+      [...galleryDirectories].map((directory) =>
+        listImageFiles(path.join(sourceDir, directory)),
+      ),
+    )
+  ).flat();
   const processed = await Promise.all(imageFiles.map(watermarkImage));
 
   console.log(

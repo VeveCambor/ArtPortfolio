@@ -8,6 +8,7 @@ type Artwork = {
   src: string;
   alt: string;
   format: string;
+  description?: string;
   className?: string;
   imageClassName?: string;
 };
@@ -38,13 +39,6 @@ const illustrationWorks: Artwork[] = [
     src: "/artworks/ilustrace/ProcesTvorby.jpeg",
     alt: "Proces tvorby ilustrace",
     format: "Proces",
-  },
-  {
-    title: "Mapa světa ke stolní hře",
-    src: "/artworks/ilustrace/mapakehre.png",
-    alt: "Barevná fantasy mapa světa ke stolní hře",
-    format: "Fantasy mapa",
-    className: "md:col-span-2",
   },
   {
     title: "Samuraj",
@@ -104,6 +98,41 @@ const illustrationWorks: Artwork[] = [
 ];
 
 const freeWorks: Artwork[] = [
+  {
+    title: "Sněžka a Krakonoš",
+    src: "/artworks/volnatvorba/SněžkaAkrakonoš.jpeg",
+    alt: "Akrylový obraz Sněžka a Krakonoš na zakázku",
+    format: "Akryl na plátně",
+    description: "Obraz na zakázku, akryl na plátně, 110 x 180 cm.",
+    className: "md:col-span-2",
+  },
+  {
+    title: "Sněžka a Krakonoš v interiéru",
+    src: "/artworks/volnatvorba/snezkaKrakonos-interier.jpeg",
+    alt: "Vizualizace obrazu Sněžka a Krakonoš v interiéru",
+    format: "Vizualizace v prostoru",
+    description:
+      "Ukázka, jak může velkoformátový akryl působit jako dominanta interiéru.",
+    className: "md:col-span-2",
+  },
+  {
+    title: "Jabloň v zahradě",
+    src: "/artworks/volnatvorba/jabloň.jpeg",
+    alt: "Olejomalba jabloně zachycující světlo v zahradě",
+    format: "Olejomalba",
+    description:
+      "Moment zachycení světla při pohledu na jabloň v naší zahradě.",
+    className: "md:col-span-2",
+  },
+  {
+    title: "Jabloň v interiéru",
+    src: "/artworks/volnatvorba/jablon-vizu-zed.jpeg",
+    alt: "Vizualizace olejomalby Jabloň v interiéru",
+    format: "Vizualizace v prostoru",
+    description:
+      "Interiérový náhled ukazuje klidnou světelnou atmosféru obrazu v prostoru.",
+    className: "md:col-span-2",
+  },
   {
     title: "Audrey",
     src: "/artworks/volnatvorba/audry.jpeg",
@@ -263,6 +292,11 @@ function ArtworkCard({
         <h3 className="mt-2 text-2xl font-semibold text-white">
           {work.title}
         </h3>
+        {work.description ? (
+          <p className="mt-2 max-w-sm text-sm leading-5 text-stone-300">
+            {work.description}
+          </p>
+        ) : null}
       </div>
     </button>
   );
