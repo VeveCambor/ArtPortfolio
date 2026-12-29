@@ -14,24 +14,24 @@ type Artwork = {
 
 const illustrationWorks: Artwork[] = [
   {
-    title: "SPAD - návrh",
+    title: "Postapo fan art obálka",
     src: "/artworks/ilustrace/Spad1-obalka.jpeg",
-    alt: "Obálková ilustrace SPAD - návrh",
-    format: "Obálková ilustrace",
+    alt: "Fan art návrh obálky pro postapo román",
+    format: "Fan art / návrh obálky",
     className: "md:col-span-2 lg:col-span-2",
     imageClassName: "object-cover",
   },
   {
-    title: "SPAD náhled",
+    title: "Náhled postapo obálky",
     src: "/artworks/ilustrace/Spad-nahlad.jpeg",
-    alt: "Náhled ilustrace SPAD",
-    format: "Náhled",
+    alt: "Náhled fan art obálky pro postapo román",
+    format: "Postapo obálka",
   },
   {
-    title: "Skica SPAD",
+    title: "Skica postapo obálky",
     src: "/artworks/ilustrace/SkicaSpad2.jpeg",
-    alt: "Skica k ilustraci SPAD",
-    format: "Proces",
+    alt: "Skica ke kompozici fan art obálky pro postapo román",
+    format: "Proces návrhu",
   },
   {
     title: "Proces tvorby",
@@ -496,7 +496,8 @@ export default function Home() {
             </h1>
             <p className="mx-auto mt-6 max-w-lg text-base leading-7 text-stone-300 sm:mx-0 sm:mt-7 sm:text-lg sm:leading-8">
               WewaCamborArt představuje autorskou ilustraci, fantasy knižní
-              tvorbu, volnou malbu, kresbu a grafické techniky.
+              tvorbu, volnou malbu, kresbu a grafické techniky. V popředí je
+              fan art návrh obálky pro postapo román.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:gap-4">
               <a
@@ -551,7 +552,7 @@ export default function Home() {
                   src={getWatermarkedSrc(
                     "/artworks/ilustrace/Spad1-obalka.jpeg",
                   )}
-                  alt="Obálková ilustrace Spad"
+                  alt="Fan art návrh obálky pro postapo román"
                   fill
                   priority
                   sizes="420px"
@@ -560,13 +561,13 @@ export default function Home() {
                 <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/5 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
                   <p className="text-xs uppercase tracking-[0.3em] text-amber-100">
-                   
+                    Fan art
                   </p>
                   <p className="mt-3 text-3xl font-semibold text-white">
-                  
+                    Postapo fan art
                   </p>
                   <p className="mt-2 text-sm leading-6 text-stone-300">
-                    Obálková ilustrace - návrh
+                    Návrh obálky pro postapo román
                   </p>
                 </div>
               </div>
@@ -579,7 +580,7 @@ export default function Home() {
         id="ilustrace"
         eyebrow="Ilustrace"
         title="Fantasy, knižní tvorba, postavy a světy s vlastním příběhem."
-        description="Galerie obsahuje Spad, procesové náhledy, mapy, charaktery, creature design i pohádkové motivy."
+        description="Galerie obsahuje fan art návrh obálky pro postapo román, procesové náhledy, mapy, charaktery, creature design i pohádkové motivy."
         works={illustrationWorks}
         onOpen={openLightbox}
       />
